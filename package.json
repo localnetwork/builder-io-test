@@ -1,0 +1,19 @@
+{
+  "name": "luxe-heights-real-estate",
+  "version": "1.0.0",
+  "description": "Premium luxury real estate website with futuristic design",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx http-server -p 3000 -c-1 -o",
+    "start": "npx http-server -p 3000 -c-1",
+    "serve": "python3 -m http.server 3000"
+  },
+  "keywords": [
+    "luxury",
+    "real-estate",
+    "premium",
+    "futuristic"
+  ],
+  "author": "",
+  "license": "MIT"
+}
